@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+
+<title>FTC Prêmios — Ação Premiada</title>
+
+<meta property="og:title" content="🎉 FTC Prêmios — Ação Premiada">
+<meta property="og:description" content="Toque no banner e participe agora">
+<meta property="og:image" content="https://i.imgur.com/FC583yN.png">
+<meta property="og:type" content="website">
+
+<style>
+body{
+  margin:0;
+  background:#050505;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  flex-direction:column;
+}
+.banner{
+  max-width:100%;
+  border-radius:14px;
+  box-shadow:0 0 30px #ffd700;
+}
+.btn{
+  margin-top:16px;
+  background:#ffd700;
+  color:#000;
+  padding:14px 28px;
+  border-radius:50px;
+  font-weight:bold;
+  font-size:18px;
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<img src="https://i.imgur.com/FC583yN.png" class="banner">
+
+<a href="https://script.google.com/macros/s/AKfycbyUHeu_5zt3pcT9gsUhX6aP9MZyKdQCZYgq-5IJ8i3XYoVSa6SCWFBUgYzhX0rvwr9k/exec" class="btn">
+PARTICIPAR AGORA
+</a>
+
+</body>
+</html>
